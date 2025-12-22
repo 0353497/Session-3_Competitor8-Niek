@@ -51,7 +51,6 @@ class ApiService {
         "duration": duration,
       };
 
-      // Add distance or weight based on what's provided
       if (distance > 0) {
         bodyData["distance"] = distance;
       }
