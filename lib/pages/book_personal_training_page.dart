@@ -106,8 +106,9 @@ class _BookPersonalTrainingPageState extends State<BookPersonalTrainingPage> {
                         messageController.value.text,
                       );
 
-                      Get.showSnackbar(GetSnackBar(title: data.toString()));
                       Get.back();
+
+                      Get.showSnackbar(GetSnackBar(title: data, message: data));
                     },
                     child: Text("Book"),
                   ),

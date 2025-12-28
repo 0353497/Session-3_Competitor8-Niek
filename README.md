@@ -8,3 +8,7 @@
 
 de tijd was helaas niet goed bij te houden vanwege dat de api niet werkte, maar als het goed is is dit nu allemaal gefixed als je het op windows runt. (die duitsers moeten snel over naar mac)
 
+
+
+totaal tijd origineel +1 uur; maar de api doet doet nog steeds k op mac, dus het is lastig programmeren op mac
+## totaal opdracht tijd + 1 :D
